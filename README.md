@@ -7,6 +7,7 @@
 - HackerEarth'20 (on site): A Python automated credit risk score (Python). 
 - Starknet Hacker House San Francisco'23 (on site): 5th place with Starknet Homepage (and NFT ads minter) (NextJS, Cairo).
 - Starknet Re{ignite}'25 (remote): With Starknet Sports Pool (Dart, Cairo).
+- Starknet Re{solve}'25 (remote): With ZK_PES the Extransensory Perception Game (Dart, Cairo, Circom, Mopro).
 
 ## Internships and Training Attendance :muscle: ##
 - Nethermind Internship (3 months)
