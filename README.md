@@ -1,8 +1,8 @@
 ### Hi there 👋 my name is Juan and these are my Blockchain contributions:
 
-### Personal Projects :mountain:
+## Personal Projects :mountain:
 
-## 2026
+### 2026
 
 - **[Starknet Dart FFI](https://github.com/rukafe0x/starknet-dart-ffi):** Open-source, Rust-powered Starknet SDK for Dart and Flutter, featuring typed JSON-RPC, real-time WebSocket subscriptions and native transaction processing (under active development).
 
@@ -28,9 +28,9 @@
 
 - **Starknet Re{solve} Hackathon:** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
 
-### Contributions :mountain:
+## Contributions :mountain:
 
-## 2026
+### 2026
 
 - **[OpenZeppelin Cairo Contracts Contribution](https://github.com/OpenZeppelin/cairo-contracts/pull/1798):** Research contribution to Falcon-512 signature verification optimization. My benchmarking work and Keccak prefix optimization technique were referenced and incorporated into a proposed upstream improvement reducing validation gas consumption.
 
