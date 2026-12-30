@@ -28,7 +28,7 @@
 
 - **Starknet Re{solve} Hackathon:** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
 
-## Contributions :mountain:
+## Contributions :construction_worker:
 
 ### 2026
 
