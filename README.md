@@ -1,5 +1,24 @@
 ### Hi there 👋 my name is Juan and these are my Blockchain contributions:
 
+## Open Source Contributions :construction_worker:
+
+### 2026
+
+- **[OpenZeppelin Cairo Contracts Contribution](https://github.com/OpenZeppelin/cairo-contracts/pull/1798):** Research contribution to Falcon-512 signature verification optimization. My benchmarking work and Keccak prefix optimization technique were referenced and incorporated into a proposed upstream improvement reducing validation gas consumption.
+
+- **[provably.fast](https://provably.fast):** AI-assisted cryptographic research and optimization of STARK provers and post-quantum signature verification.
+  - Stwo performance [optimization](https://stwo.provably.fast/#/people/rukafe0x) promoted to the official frontier.
+  - Former leaderboard [records](https://provably.fast/standings) for Falcon 512, Falcon-1024, ML-DSA-44 and ML-DSA-87. 
+  - Published in [Cryptographic Research Update No. 1](https://github.com/odinfree/cryptographic-research-update/blob/main/issues/no-01.md).
+
+- **[Mopro](https://github.com/zkmopro/mopro/pull/729):** Developed a Garaga calldata adapter for mobile Groth16 proof generation and Starknet on-chain verification.
+
+- **[Starknet.dart](https://github.com/focustree/starknet.dart/pull/567):** JSON-RPC v0.10.2 upgrade, new WebSocket subscriptions, SNIP-29 Paymaster integration, SNIP-34 support and development tooling improvements.
+
+### 2025
+
+- **[Starknet.dart](https://github.com/focustree/starknet.dart):** Nine merged pull requests covering JSON-RPC v0.8.0 WebSocket support, AVNU Paymaster integration, transaction v3 migration, gas fee estimation and Devnet tooling. 
+
 ## Personal Projects :mountain:
 
 ### 2026
@@ -28,26 +47,7 @@
 
 - **[Starknet Re{solve} Hackathon](https://devpost.com/software/zk_pes-extrasensory-perception-game):** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
 
-## Contributions :construction_worker:
-
-### 2026
-
-- **[OpenZeppelin Cairo Contracts Contribution](https://github.com/OpenZeppelin/cairo-contracts/pull/1798):** Research contribution to Falcon-512 signature verification optimization. My benchmarking work and Keccak prefix optimization technique were referenced and incorporated into a proposed upstream improvement reducing validation gas consumption.
-
-- **[provably.fast](https://provably.fast):** AI-assisted cryptographic research and optimization of STARK provers and post-quantum signature verification.
-  - Stwo performance [optimization](https://stwo.provably.fast/#/people/rukafe0x) promoted to the official frontier.
-  - Former leaderboard [records](https://provably.fast/standings) for Falcon 512, Falcon-1024, ML-DSA-44 and ML-DSA-87. 
-  - Published in [Cryptographic Research Update No. 1](https://github.com/odinfree/cryptographic-research-update/blob/main/issues/no-01.md).
-
-- **[Mopro](https://github.com/zkmopro/mopro/pull/729):** Developed a Garaga calldata adapter for mobile Groth16 proof generation and Starknet on-chain verification.
-
-- **[Starknet.dart](https://github.com/focustree/starknet.dart/pull/567):** JSON-RPC v0.10.2 upgrade, new WebSocket subscriptions, SNIP-29 Paymaster integration, SNIP-34 support and development tooling improvements.
-
-### 2025
-
-- **[Starknet.dart](https://github.com/focustree/starknet.dart):** Nine merged pull requests covering JSON-RPC v0.8.0 WebSocket support, AVNU Paymaster integration, transaction v3 migration, gas fee estimation and Devnet tooling. 
-
-## Previous Work since 2022
+## Previous Work since 2022:
 
 ## Hackathons :trophy: ##
 - HackerEarth'20 (on site): A Python automated credit risk score (Python). 
