@@ -24,9 +24,9 @@
 
 - **[ZKPES](https://github.com/rukafe0x/zk_guess):** Privacy-preserving mobile game featuring on-device zero-knowledge proof generation and Starknet on-chain verification using Flutter, Circom, Mopro, Garaga and Cairo.(Not Production-Ready)
 
-- **[Starknet Re{ignite} Hackathon]:(https://www.hackquest.io/projects/Starknet-Hackathon-Re%7Bignite%7D-Starknet-Sports-Pool)** Developed Starknet Sports Pool using Flutter and Cairo.
+- **[Starknet Re{ignite} Hackathon](https://www.hackquest.io/projects/Starknet-Hackathon-Re%7Bignite%7D-Starknet-Sports-Pool):** Developed Starknet Sports Pool using Flutter and Cairo.
 
-- **[Starknet Re{solve} Hackathon]:(https://devpost.com/software/zk_pes-extrasensory-perception-game)** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
+- **[Starknet Re{solve} Hackathon](https://devpost.com/software/zk_pes-extrasensory-perception-game):** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
 
 ## Contributions :construction_worker:
 
