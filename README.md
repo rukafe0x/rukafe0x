@@ -1,6 +1,5 @@
 ### Hi there 👋 my name is Juan and these are my Blockchain contributions:
 
-## Personal Projects :mountain: ##
 ## Projects & Contributions :mountain:
 
 ### 2026
@@ -42,7 +41,7 @@
 
 - **Starknet Re{solve} Hackathon:** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
 
-### Previous Work
+## Previous Work
 
 ## Hackathons :trophy: ##
 - HackerEarth'20 (on site): A Python automated credit risk score (Python). 
