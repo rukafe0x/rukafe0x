@@ -1,8 +1,49 @@
 ### Hi there 👋 my name is Juan and these are my Blockchain contributions:
 
 ## Personal Projects :mountain: ##
--	Starknet Sport Pool (under construction): A mobile phone sports prediction app where you, your friends and family will have a lot of fun betting in funny and personal sports leagues.
-  
+## Projects & Contributions :mountain:
+
+### 2026
+
+- **[Starknet Dart FFI](https://github.com/rukafe0x/starknet-dart-ffi):** Open-source, Rust-powered Starknet SDK for Dart and Flutter, featuring typed JSON-RPC, real-time WebSocket subscriptions and native transaction processing (under active development).
+
+- **[OpenZeppelin Cairo Contracts Contribution](https://github.com/OpenZeppelin/cairo-contracts/pull/1798):** Research contribution to Falcon-512 signature verification optimization. My benchmarking work and Keccak prefix optimization technique were referenced and incorporated into a proposed upstream improvement reducing validation gas consumption.
+
+- **[provably.fast](https://provably.fast):** AI-assisted cryptographic research and optimization of STARK provers and post-quantum signature verification.
+  - Stwo performance optimization promoted to the official frontier.
+  - Former leaderboard records for Falcon 512, Falcon-1024, ML-DSA-44 and ML-DSA-87.
+  - Featured in [Cryptographic Research Update No. 1](https://github.com/odinfree/cryptographic-research-update/blob/main/issues/no-01.md).
+
+- **[Mopro](https://github.com/zkmopro/mopro/pull/729):** Developed a Garaga calldata adapter for mobile Groth16 proof generation and Starknet on-chain verification.
+
+- **[Starknet.dart](https://github.com/focustree/starknet.dart/pull/567):** JSON-RPC v0.10.2 upgrade, new WebSocket subscriptions, SNIP-29 Paymaster integration, SNIP-34 support and development tooling improvements.
+
+- ** AI Video Production Agent:** AI-powered video generation platform integrating A2A, ERC-8004, x402 payments and Coinbase CDP Bazaar.
+
+- **Starknet x402 Facilitator:** Developed a native USDC payment facilitator using SNIP-9 Outside Execution, enabling gas-sponsored agent-to-agent payments on Starknet.(Not Production-Ready)
+
+- **AI Agent Clients:** Developed headless A2A and x402 clients for Starknet, Base and Coinbase CDP Bazaar, enabling automated service discovery and payments.
+
+- **AI Content Automation:** Autonomous video generation and publishing workflows using AI models, n8n, YouTube and TikTok APIs.
+
+- **Prediction Market Analytics:** Quantitative market analysis, real-time price monitoring and automated trading research for Polymarket.(Not Production-Ready)
+
+- **[ZKPES](https://github.com/rukafe0x/zk_guess_noir):** Enhanced mobile zero-knowledge gaming architecture with integrated on-device proof and Garaga calldata generation.(Not Production-Ready)
+
+### 2025
+
+- **[Starknet Sports Pool](https://github.com/rukafe0x/starknet_sports_pool):** Blockchain-powered mobile sports prediction app for creating and competing in private leagues with friends and family.(Not Production-Ready)
+
+- **[ZKPES](https://github.com/rukafe0x/zk_guess):** Privacy-preserving mobile game featuring on-device zero-knowledge proof generation and Starknet on-chain verification using Flutter, Circom, Mopro, Garaga and Cairo.(Not Production-Ready)
+
+- **[Starknet.dart](https://github.com/focustree/starknet.dart):** Nine merged pull requests covering JSON-RPC v0.8.0 WebSocket support, AVNU Paymaster integration, transaction v3 migration, gas fee estimation and Devnet tooling. 
+
+- **Starknet Re{ignite} Hackathon:** Developed Starknet Sports Pool using Flutter and Cairo.
+
+- **Starknet Re{solve} Hackathon:** Developed ZKPES, a mobile zero-knowledge game using Flutter, Cairo, Circom and Mopro.
+
+### Previous Work
+
 ## Hackathons :trophy: ##
 - HackerEarth'20 (on site): A Python automated credit risk score (Python). 
 - Starknet Hacker House San Francisco'23 (on site): 5th place with Starknet Homepage (and NFT ads minter) (NextJS, Cairo).
