@@ -47,7 +47,7 @@
 
 - **[Starknet.dart](https://github.com/focustree/starknet.dart):** Nine merged pull requests covering JSON-RPC v0.8.0 WebSocket support, AVNU Paymaster integration, transaction v3 migration, gas fee estimation and Devnet tooling. 
 
-## Previous Work
+## Previous Work since 2022
 
 ## Hackathons :trophy: ##
 - HackerEarth'20 (on site): A Python automated credit risk score (Python). 
