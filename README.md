@@ -4,19 +4,19 @@
 
 ### 2026
 
-- **[Starknet Dart FFI](https://github.com/rukafe0x/starknet-dart-ffi):** Open-source, Rust-powered Starknet SDK for Dart and Flutter, featuring typed JSON-RPC, real-time WebSocket subscriptions and native transaction processing (under active development).
+- **[Starknet Dart FFI](https://github.com/rukafe0x/starknet-dart-ffi):** Open-source, Rust-powered Starknet SDK for Dart and Flutter, featuring typed JSON-RPC, real-time WebSocket subscriptions and native transaction processing (under construction).
 
-- ** AI Video Production Agent:** AI-powered video generation platform integrating A2A, ERC-8004, x402 payments and Coinbase CDP Bazaar.
+- **AI Video Production Agent:** AI-powered video generation platform integrating A2A, ERC-8004, x402 payments and Coinbase CDP Bazaar.
 
 - **Starknet x402 Facilitator:** Developed a native USDC payment facilitator using SNIP-9 Outside Execution, enabling gas-sponsored agent-to-agent payments on Starknet.(Not Production-Ready)
 
 - **AI Agent Clients:** Developed headless A2A and x402 clients for Starknet, Base and Coinbase CDP Bazaar, enabling automated service discovery and payments.
 
-- **AI Content Automation:** Autonomous video generation and publishing workflows using AI models, n8n, YouTube and TikTok APIs.
+- **AI Content Automation:** Autonomous video generation and publishing workflows using AI models, Tubelab, n8n, YouTube and TikTok APIs.
 
 - **Prediction Market Analytics:** Quantitative market analysis, real-time price monitoring and automated trading research for Polymarket.(Not Production-Ready)
 
-- **[ZKPES](https://github.com/rukafe0x/zk_guess_noir):** Enhanced mobile zero-knowledge gaming architecture with integrated on-device proof and Garaga calldata generation.(Not Production-Ready)
+- **[ZKPES](https://github.com/rukafe0x/zk_guess_noir):** Guess the secret number of your opponent. Enhanced mobile zero-knowledge gaming architecture with integrated on-device proof and Garaga calldata generation. Secret number stored in Starknet blockchain using SNARKs (Not Production-Ready)
 
 ### 2025
 
